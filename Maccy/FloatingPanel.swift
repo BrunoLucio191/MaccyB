@@ -127,7 +127,7 @@ class FloatingPanel<Content: View>: NSPanel, NSWindowDelegate {
       var anchorX = frame.minX + width / 2 - screenFrame.minX
       
       // With the preview open on the left, the list sits at the right edge of the window
-      if AppState.shared.preview.state.isOpen && AppState.shared.preview.placement == .left {
+      if AppState.shared.preview.state.isOpen && AppState.shared.preview.placement == .right {
         anchorX = frame.maxX - width / 2 - screenFrame.minX
       }
       let anchorY = frame.maxY - screenFrame.minY
