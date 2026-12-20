@@ -244,7 +244,7 @@ class SlideoutController {
     guard !state.isOpen else { return }
 
     // Open right away when there is no delay, so the preview shows with the popup.
-    if Defaults[.previewDelay] == 0 {
+    if !Defaults[.previewOpeningAnimation] {
       togglePreview(trigger: .autoOpen)
       return
     }
