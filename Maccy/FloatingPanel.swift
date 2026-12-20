@@ -195,8 +195,8 @@ class FloatingPanel<Content: View>: NSPanel, NSWindowDelegate {
   }
 
   func windowDidEndLiveResize(_ notification: Notification) {
-    AppState.shared.preview.startAutoOpen()
     AppState.shared.preview.endResize()
+    AppState.shared.preview.startAutoOpen()
   }
 
   func windowDidBecomeKey(_ notification: Notification) {
